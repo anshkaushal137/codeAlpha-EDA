@@ -40,6 +40,4 @@ df["Survived"].value_counts().plot(kind="bar")
 
 plt.title("Survival Count")
 plt.xlabel("Survived")
-plt.ylabel("Number of Passengers")
-
-plt.show()
+plt.ylabel("Number of Passen
